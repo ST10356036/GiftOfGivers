@@ -1,0 +1,11 @@
+@model IEnumerable<GiftOfGivers.Web.Models.Disaster>
+<h2>Disaster Reports</h2>
+<table class="table table-bordered">
+    <thead><tr><th>ID</th><th>Title</th><th>Date</th><th>Description</th></tr></thead>
+    <tbody>
+    @foreach (var d in Model)
+    {
+        <tr><td>@d.Id</td><td>@d.Title</td><td>@d.Date</td><td>@d.Description</td></tr>
+    }
+    </tbody>
+</table>
